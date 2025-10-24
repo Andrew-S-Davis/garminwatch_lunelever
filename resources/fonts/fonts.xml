@@ -1,0 +1,6 @@
+<resources>
+  <fonts>
+    <font id="Bodoni_Numbers" filename="numbers.fnt" filter="0123456789" />
+    <font id="Bodoni_Days" filename="days.fnt" filter="SunMonTuesWedThursFriSat." />
+  </fonts>
+</resources>
